@@ -1,0 +1,1 @@
+Application licensed under [MIT](https://github.com/The-Studio-of-Sadiq/Electron-Scattering/blob/main/LICENSE); ELSEPA 2021 licensed under [CC BY-NC 3.0](https://creativecommons.org/licenses/by-nc/3.0/). Found an issue? [Report it on GitHub](https://github.com/The-Studio-of-Sadiq/Electron-Scattering/issues).
